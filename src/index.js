@@ -1,7 +1,7 @@
 // Password lock: every request needs HTTP Basic Auth before any page is served.
 // Password lives in the SITE_PASSWORD secret (Cloudflare dashboard > Worker > Settings > Variables and Secrets).
 // To unlock the site publicly, set LOCKED to false (or remove this file and "main" from wrangler.jsonc).
-const LOCKED = true;
+const LOCKED = false;
 const USER = "ethan";
 
 function unauthorized() {

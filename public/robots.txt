@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ethancullis.com/sitemap.xml

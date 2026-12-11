@@ -16,11 +16,6 @@ wrangler.jsonc   Cloudflare config (custom domains: ethancullis.com, www)
 
 ## Before going live
 
-Search `index.html` for `TODO` and fill in:
-- Instagram handle (2 spots)
-- LinkedIn URL
-- Email (currently hello@ethancullis.com; set up Cloudflare Email Routing to forward it to your inbox)
-
 ## Deploy from GitHub
 
 1. Push this folder to a GitHub repo (for example `ethancullis/ethancullis.com`).

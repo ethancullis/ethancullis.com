@@ -1,0 +1,60 @@
+:root {
+  --night: #16202a;
+  --paper: #ece6d9;
+  --soft: #a7aeb4;
+  --sky: #9cc3e6;
+  --rule: #2c3a47;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--night);
+  color: var(--paper);
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-optical-sizing: auto;
+  font-size: 19px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--paper); text-decoration: underline; text-decoration-color: var(--sky); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a:hover { color: var(--sky); }
+a:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; border-radius: 2px; }
+
+.page { max-width: 680px; margin: 0 auto; padding: 0 28px; }
+
+header { padding: 14vh 0 8vh; }
+.me { display: block; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 36px; }
+h1 {
+  font-weight: 800;
+  font-stretch: 75%;
+  font-size: clamp(76px, 19vw, 176px);
+  line-height: .84;
+  letter-spacing: -0.03em;
+  margin-left: -0.04em;
+}
+.intro { margin-top: 40px; font-size: clamp(21px, 2.6vw, 25px); line-height: 1.45; max-width: 30ch; }
+
+section { padding: 44px 0; border-top: 1px solid var(--rule); }
+h2 { font-weight: 700; font-size: 19px; color: var(--sky); margin-bottom: 14px; }
+p + p { margin-top: 14px; }
+
+.things { list-style: none; }
+.things li + li { margin-top: 22px; }
+.things strong { font-weight: 700; display: block; }
+.things span { color: var(--soft); }
+
+.umbrella { margin-top: 28px; color: var(--soft); }
+.links { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 28px; }
+
+footer { padding: 44px 0 64px; font-size: 15px; color: var(--soft); }
+
+@media (max-width: 520px) {
+  body { font-size: 18px; }
+  header { padding: 12vh 0 6vh; }
+}
+
+nav.top { display: flex; gap: 24px; padding-top: 28px; font-size: 16px; }
+nav.top a { text-decoration-color: transparent; color: var(--soft); }
+nav.top a:hover, nav.top a[aria-current="page"] { color: var(--paper); text-decoration-color: var(--sky); }
+.page-title { padding: 10vh 0 6vh; }
+.page-title h1 { font-size: clamp(64px, 15vw, 132px); }
+.page-title p { margin-top: 28px; font-size: clamp(20px, 2.4vw, 23px); max-width: 34ch; }
